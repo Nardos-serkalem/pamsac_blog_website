@@ -1,0 +1,248 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+:root {
+  --radius: 0.5rem;
+
+  /* Deep space base */
+  --background: oklch(0.16 0.028 265);
+  --foreground: oklch(0.965 0.005 260);
+  --card: oklch(0.202 0.031 264);
+  --card-foreground: oklch(0.965 0.005 260);
+  --popover: oklch(0.19 0.03 264);
+  --popover-foreground: oklch(0.965 0.005 260);
+
+  /* Aurora teal-green */
+  --primary: oklch(0.845 0.168 165);
+  --primary-foreground: oklch(0.17 0.03 265);
+  --primary-glow: oklch(0.9 0.14 172);
+
+  /* Plasma blue */
+  --secondary: oklch(0.245 0.04 264);
+  --secondary-foreground: oklch(0.965 0.005 260);
+  --plasma: oklch(0.63 0.19 265);
+  --plasma-foreground: oklch(0.98 0.005 260);
+
+  /* Solar flare */
+  --flare: oklch(0.7 0.19 45);
+  --flare-deep: oklch(0.53 0.18 28);
+  --flare-foreground: oklch(0.99 0.01 80);
+
+  --muted: oklch(0.24 0.032 264);
+  --muted-foreground: oklch(0.72 0.022 258);
+  --accent: oklch(0.26 0.04 262);
+  --accent-foreground: oklch(0.965 0.005 260);
+  --destructive: oklch(0.6 0.21 25);
+  --destructive-foreground: oklch(0.985 0.003 248);
+  --border: oklch(0.32 0.035 262 / 55%);
+  --input: oklch(0.32 0.035 262 / 65%);
+  --ring: oklch(0.845 0.168 165);
+  --chart-1: oklch(0.845 0.168 165);
+  --chart-2: oklch(0.63 0.19 265);
+  --chart-3: oklch(0.7 0.19 45);
+  --chart-4: oklch(0.75 0.13 200);
+  --chart-5: oklch(0.6 0.15 320);
+  --sidebar: oklch(0.18 0.03 264);
+  --sidebar-foreground: oklch(0.965 0.005 260);
+  --sidebar-primary: oklch(0.845 0.168 165);
+  --sidebar-primary-foreground: oklch(0.17 0.03 265);
+  --sidebar-accent: oklch(0.26 0.04 262);
+  --sidebar-accent-foreground: oklch(0.965 0.005 260);
+  --sidebar-border: oklch(0.32 0.035 262 / 55%);
+  --sidebar-ring: oklch(0.845 0.168 165);
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --gradient-aurora: linear-gradient(
+    120deg,
+    oklch(0.845 0.168 165),
+    oklch(0.75 0.15 195),
+    oklch(0.63 0.19 265)
+  );
+  --gradient-flare: linear-gradient(120deg, oklch(0.72 0.19 48), oklch(0.53 0.18 28));
+  --gradient-mesh:
+    radial-gradient(60% 55% at 12% 10%, oklch(0.63 0.19 265 / 22%), transparent 70%),
+    radial-gradient(55% 50% at 88% 20%, oklch(0.845 0.168 165 / 16%), transparent 70%),
+    radial-gradient(70% 60% at 60% 100%, oklch(0.7 0.19 45 / 12%), transparent 70%);
+  --shadow-glow: 0 0 40px -8px oklch(0.845 0.168 165 / 40%);
+  --shadow-panel: 0 24px 60px -30px oklch(0 0 0 / 80%);
+}
+
+@theme inline {
+  --color-primary-glow: var(--primary-glow);
+  --color-plasma: var(--plasma);
+  --color-plasma-foreground: var(--plasma-foreground);
+  --color-flare: var(--flare);
+  --color-flare-deep: var(--flare-deep);
+  --color-flare-foreground: var(--flare-foreground);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+}
+
+.dark {
+  --background: oklch(0.129 0.042 264.695);
+  --foreground: oklch(0.984 0.003 247.858);
+  --card: oklch(0.208 0.042 265.755);
+  --card-foreground: oklch(0.984 0.003 247.858);
+  --popover: oklch(0.208 0.042 265.755);
+  --popover-foreground: oklch(0.984 0.003 247.858);
+  --primary: oklch(0.929 0.013 255.508);
+  --primary-foreground: oklch(0.208 0.042 265.755);
+  --secondary: oklch(0.279 0.041 260.031);
+  --secondary-foreground: oklch(0.984 0.003 247.858);
+  --muted: oklch(0.279 0.041 260.031);
+  --muted-foreground: oklch(0.704 0.04 256.788);
+  --accent: oklch(0.279 0.041 260.031);
+  --accent-foreground: oklch(0.984 0.003 247.858);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.551 0.027 264.364);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.208 0.042 265.755);
+  --sidebar-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-accent: oklch(0.279 0.041 260.031);
+  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.551 0.027 264.364);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@utility bg-mesh {
+  background-image: var(--gradient-mesh);
+}
+
+@utility bg-starfield {
+  background-image:
+    radial-gradient(1px 1px at 20% 30%, oklch(1 0 0 / 45%), transparent 60%),
+    radial-gradient(1px 1px at 70% 12%, oklch(1 0 0 / 35%), transparent 60%),
+    radial-gradient(1.4px 1.4px at 45% 70%, oklch(1 0 0 / 30%), transparent 60%),
+    radial-gradient(1px 1px at 85% 60%, oklch(1 0 0 / 40%), transparent 60%),
+    radial-gradient(1px 1px at 12% 82%, oklch(1 0 0 / 28%), transparent 60%),
+    radial-gradient(1.2px 1.2px at 60% 45%, oklch(1 0 0 / 22%), transparent 60%);
+  background-size: 900px 900px;
+}
+
+@utility text-aurora {
+  background-image: var(--gradient-aurora);
+  background-clip: text;
+  color: transparent;
+}
+
+@utility surface-panel {
+  background-color: color-mix(in oklab, var(--card) 80%, transparent);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-panel);
+  backdrop-filter: blur(10px);
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@utility reveal {
+  opacity: 0;
+}
+
+@utility reveal-in {
+  animation: reveal-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
