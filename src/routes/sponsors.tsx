@@ -20,9 +20,7 @@ export const Route = createFileRoute("/sponsors")({
 });
 
 const tiers = [
-  { name: "Platinum", count: 2, note: "Headline visibility, plenary session naming" },
-  { name: "Gold", count: 3, note: "Session sponsorship and exhibition space" },
-  { name: "Silver", count: 4, note: "Programme listing and exhibition table" },
+  { name: "Sponsers", count: 2, note: "Headline visibility, plenary session naming" },
   { name: "Partners", count: 6, note: "Institutional and academic collaborators" },
 ];
 
@@ -78,7 +76,6 @@ function SponsorsPage() {
               Sponsorship packages give your organization visibility with an international audience
               of space scientists, agency representatives and operational service providers, and
               directly support student and early-career participation from across the region.
-              Tailored packages are available on request.
             </p>
             <Button asChild variant="aurora" size="xl" className="mt-8">
               <Link to="/contact">

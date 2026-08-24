@@ -4,6 +4,9 @@ import confPoster from "@/assets/conf-poster.jpg";
 import confGroup from "@/assets/conf-group.jpg";
 import observatory from "@/assets/observatory.jpg";
 import satellite from "@/assets/satellite.jpg";
+import spsc2020_2 from "@/assets/call2026.jpg";
+import spsc2021_1 from "@/assets/photo_2026-08-24_11-49-44.jpg";
+import spsc2021_2 from "@/assets/photo_2026-08-24_11-51-05.jpg";
 
 /** Edit these two values to update the hero date and the countdown. */
 export const CONFERENCE_DATE_LABEL = "[Month] 2027 · Addis Ababa, Ethiopia";
@@ -105,7 +108,6 @@ export type PastConference = {
   description: string;
   stats: { label: string; value: string }[];
   images: { src: string; alt: string }[];
-  programUrl?: string;
 };
 
 export const pastConferences: PastConference[] = [
@@ -113,22 +115,31 @@ export const pastConferences: PastConference[] = [
     year: "2026",
     edition: "6th Edition",
     title: "PAMSAC 2026",
-    dates: "[Placeholder dates] 2026",
+    dates: "[Dates to be updated] 2026",
     venue: "Addis Ababa, Ethiopia",
     description:
-      "The sixth edition placed operational space weather services at the centre of the programme, with dedicated sessions on GNSS reliability across the equatorial sector. Participants from African, European and Asian institutions presented observational and modelling results. Placeholder text — replace with the final report summary.",
+      "The sixth edition of PAMSAC continued the conference's focus on planetary aeronomy, magnetism, space weather, and related geospace sciences. The programme brought together researchers, scientists, students, and professionals to exchange scientific results, strengthen collaboration, and advance space science research in Africa.",
     stats: [
       { label: "Participants", value: "180+" },
       { label: "Presentations", value: "60" },
       { label: "Countries", value: "14" },
     ],
     images: [
-      { src: confHall, alt: "Plenary session at PAMSAC 2026" },
-      { src: confPoster, alt: "Poster session discussions at PAMSAC 2026" },
-      { src: satellite, alt: "Satellite operations session illustration" },
+      {
+        src: spsc2021_1,
+        alt: "Plenary session at PAMSAC 2026",
+      },
+      {
+        src: spsc2021_1,
+        alt: "Poster session discussions at PAMSAC 2026",
+      },
+      {
+        src: spsc2021_1,
+        alt: "Satellite operations session illustration",
+      },
     ],
-    programUrl: "#",
   },
+
   {
     year: "2025",
     edition: "5th Edition",
@@ -136,75 +147,170 @@ export const pastConferences: PastConference[] = [
     dates: "22–24 April 2025",
     venue: "Addis Ababa, Ethiopia",
     description:
-      "PAMSAC 2025 focused on ionosphere–thermosphere coupling over the equatorial region and the expansion of Ethiopia's ground-based observation network. The programme combined keynote lectures, parallel technical sessions and a hands-on data analysis workshop for early-career researchers.",
+      "PAMSAC 2025 focused on ionosphere–thermosphere coupling over the equatorial region and the expansion of Ethiopia's ground-based observation network. The programme combined keynote lectures, parallel technical sessions, and opportunities for early-career researchers to engage in scientific exchange and data analysis.",
     stats: [
-      { label: "Participants", value: "160" },
-      { label: "Presentations", value: "54" },
+      { label: "Participants", value: "40" },
+      { label: "Presentations", value: "24" },
       { label: "Countries", value: "12" },
     ],
     images: [
-      { src: confGroup, alt: "Group photograph of PAMSAC 2025 delegates" },
-      { src: confHall, alt: "Keynote lecture at PAMSAC 2025" },
-      { src: observatory, alt: "Field visit to a ground observatory" },
+      {
+        src: spsc2021_2,
+        alt: "Group photograph of PAMSAC 2025 delegates",
+      },
+      {
+        src: spsc2021_2,
+        alt: "Keynote lecture at PAMSAC 2025",
+      },
+      {
+        src: spsc2021_2,
+        alt: "Field visit to a ground observatory",
+      },
     ],
-    programUrl: "#",
   },
+
   {
     year: "2024",
     edition: "4th Edition",
     title: "PAMSAC 2024",
-    dates: "[Placeholder dates] 2024",
+    dates: "[Dates to be updated] 2024",
     venue: "Addis Ababa, Ethiopia",
     description:
-      "The conference was rebranded from SPSC to PAMSAC in 2024, broadening its scope to planetary aeronomy, magnetism and space weather. The edition introduced a dedicated space weather applications track aimed at aviation and power-sector stakeholders.",
+      "The conference transitioned from the SPSC identity to PAMSAC, broadening its scientific scope to planetary aeronomy, magnetism, and space weather. The edition provided a platform for researchers and professionals to discuss advances in space science and its applications.",
     stats: [
       { label: "Participants", value: "140" },
       { label: "Presentations", value: "48" },
       { label: "Countries", value: "10" },
     ],
     images: [
-      { src: confPoster, alt: "Poster session at PAMSAC 2024" },
-      { src: auroraEarth, alt: "Aurora over Earth — space weather session visual" },
-      { src: confHall, alt: "Technical session at PAMSAC 2024" },
+      {
+        src: confPoster,
+        alt: "Poster session at PAMSAC 2024",
+      },
+      {
+        src: auroraEarth,
+        alt: "Aurora over Earth — space weather session visual",
+      },
+      {
+        src: confHall,
+        alt: "Technical session at PAMSAC 2024",
+      },
     ],
-    programUrl: "#",
   },
+
   {
     year: "2023",
     edition: "SPSC 2023",
     title: "Space and Planetary Science Conference 2023",
-    dates: "[Placeholder dates] 2023",
+    dates: "[Dates to be updated] 2023",
     venue: "Addis Ababa, Ethiopia",
     description:
-      "The final edition under the SPSC name emphasised regional collaboration and capacity building in geospace science. Sessions covered geomagnetism, heliospheric physics and the growth of Ethiopia's magnetometer and GNSS receiver networks.",
+      "The final edition under the SPSC name emphasized regional scientific collaboration and capacity building in space and geospace science. Sessions addressed geomagnetism, heliospheric physics, planetary science, and the development of ground-based observation capabilities.",
     stats: [
       { label: "Participants", value: "120" },
       { label: "Presentations", value: "40" },
       { label: "Countries", value: "9" },
     ],
     images: [
-      { src: observatory, alt: "Observatory antennas under a night sky" },
-      { src: confHall, alt: "Session in progress at SPSC 2023" },
-      { src: confGroup, alt: "Delegates at SPSC 2023" },
+      {
+        src: observatory,
+        alt: "Observatory antennas under a night sky",
+      },
+      {
+        src: confHall,
+        alt: "Session in progress at SPSC 2023",
+      },
+      {
+        src: confGroup,
+        alt: "Delegates at SPSC 2023",
+      },
     ],
   },
+
   {
     year: "2022",
     edition: "SPSC 2022",
     title: "Space and Planetary Science Conference 2022",
-    dates: "[Placeholder dates] 2022",
+    dates: "[Dates to be updated] 2022",
     venue: "Addis Ababa, Ethiopia",
     description:
-      "SPSC 2022 brought together researchers working on planetary atmospheres and near-Earth space, with a strong student participation programme. Placeholder text — replace with the archived report and photographs.",
+      "SPSC 2022 brought together researchers, students, and professionals working across space and planetary science. The conference provided a platform for scientific presentations, knowledge exchange, and collaboration in areas related to planetary atmospheres, near-Earth space, and space science research.",
     stats: [
       { label: "Participants", value: "100" },
       { label: "Presentations", value: "35" },
       { label: "Countries", value: "8" },
     ],
     images: [
-      { src: satellite, alt: "Satellite in orbit — mission session visual" },
-      { src: confPoster, alt: "Student poster presentations at SPSC 2022" },
-      { src: auroraEarth, alt: "Aurora seen from orbit" },
+      {
+        src: satellite,
+        alt: "Satellite in orbit — mission session visual",
+      },
+      {
+        src: confPoster,
+        alt: "Student poster presentations at SPSC 2022",
+      },
+      {
+        src: auroraEarth,
+        alt: "Aurora seen from orbit",
+      },
+    ],
+  },
+
+  {
+    year: "2021",
+    edition: "SPSC 2021",
+    title: "Space and Planetary Science Conference 2021",
+    dates: "[Dates to be updated] 2021",
+    venue: "Addis Ababa, Ethiopia",
+    description:
+      "The 2021 edition of the Space and Planetary Science Conference provided an avenue for researchers, students, and professionals to present scientific work and exchange knowledge in space and planetary sciences. The conference contributed to strengthening scientific networking and collaboration in Ethiopia and the wider African research community.",
+    stats: [
+      { label: "Participants", value: "[To be updated]" },
+      { label: "Presentations", value: "[To be updated]" },
+      { label: "Countries", value: "[To be updated]" },
+    ],
+    images: [
+      {
+        src: confHall,
+        alt: "Scientific conference session",
+      },
+      {
+        src: confGroup,
+        alt: "Conference participants",
+      },
+      {
+        src: observatory,
+        alt: "Space science observatory",
+      },
+    ],
+  },
+
+  {
+    year: "2020",
+    edition: "SPSC 2020",
+    title: "Space and Planetary Science Conference 2020",
+    dates: "[Dates to be updated] 2020",
+    venue: "Addis Ababa, Ethiopia",
+    description:
+      "The 2020 edition marked an early chapter in the scientific conference series that developed into PAMSAC. It brought together researchers and students interested in space and planetary sciences and provided a platform for scientific discussion, knowledge exchange, and collaboration.",
+    stats: [
+      { label: "Participants", value: "[To be updated]" },
+      { label: "Presentations", value: "[To be updated]" },
+      { label: "Countries", value: "[To be updated]" },
+    ],
+    images: [
+      {
+        src: satellite,
+        alt: "Satellite and space science illustration",
+      },
+      {
+        src: confPoster,
+        alt: "Scientific conference poster",
+      },
+      {
+        src: confHall,
+        alt: "Conference hall",
+      },
     ],
   },
 ];

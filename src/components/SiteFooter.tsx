@@ -8,8 +8,8 @@ export function SiteFooter() {
         <div className="md:col-span-2">
           <h3 className="font-display text-lg font-bold">PAMSAC</h3>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
-            Planetary Aeronomy, Magnetism, and Space Weather Annual Conference — organized by the
-            Space and Planetary Science Division of the Space Science and Geospatial Institute
+            Planetary Aeronomy, Magnetism, and Space Weather Annual Conference organized by the
+            Space and Planetary Science LEO of the Space Science and Geospatial Institute
             (SSGI), Ethiopia.
           </p>
           <div className="mt-5 space-y-2 text-sm text-muted-foreground">

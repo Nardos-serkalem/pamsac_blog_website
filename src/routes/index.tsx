@@ -51,7 +51,7 @@ function Index() {
           </Reveal>
           <Reveal delay={90}>
             <h1 className="mt-6 max-w-4xl text-5xl font-bold leading-[1.05] md:text-7xl">
-              PAMSAC 2027 — <span className="text-aurora">Coming Soon</span>
+              PAMSAC 2027 <span className="text-aurora">Coming Soon</span>
             </h1>
           </Reveal>
           <Reveal delay={160}>
@@ -136,7 +136,7 @@ function Index() {
                 actionable regional recommendations.
               </p>
               <Button asChild variant="outlineGlow" className="mt-7">
-                <Link to="/about">
+                <Link to="/Committee">
                   Committees <ArrowRight className="size-4" />
                 </Link>
               </Button>
