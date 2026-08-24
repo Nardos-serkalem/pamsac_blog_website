@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { Menu, X, Orbit } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import ssgiLogo from "@/assets/ssgii.png";
 import { Button } from "@/components/ui/button";
 
 const links = [
   { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
+  { to: "/committees", label: "Committees" },
   { to: "/past-conferences", label: "Past Conferences" },
   { to: "/thematic-areas", label: "Thematic Areas" },
   { to: "/sponsors", label: "Sponsors & Partners" },
@@ -16,16 +17,18 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border/70 bg-background/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5">
+   <header className="sticky top-0 z-50 border-b border-white/10 bg-background/25 backdrop-blur-md"><div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5">
         <Link to="/" className="flex items-center gap-2.5" onClick={() => setOpen(false)}>
-          <span className="flex size-9 items-center justify-center rounded-md border border-primary/40 bg-primary/10 text-primary">
-            <Orbit className="size-5" />
-          </span>
+        <span className="flex h-25 w-25 shrink-0 items-center justify-center">
+  <img
+    src={ssgiLogo}
+    alt="Space Science and Geospatial Institute"
+    className="h-25 w-25 object-contain"
+  />
+</span>
           <span className="leading-tight">
-            <span className="block font-display text-base font-bold tracking-tight">PAMSAC</span>
+            <span className="block font-display text-base font-bold tracking-tight"></span>
             <span className="block text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-              SSGI · Ethiopia
             </span>
           </span>
         </Link>

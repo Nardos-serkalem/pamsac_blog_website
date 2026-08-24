@@ -9,7 +9,7 @@ const title = "About PAMSAC — SSGI Space and Planetary Science Division";
 const description =
   "The history, mission and objectives of PAMSAC, the annual geospace science conference of SSGI's Space and Planetary Science Division in Ethiopia.";
 
-export const Route = createFileRoute("/about")({
+export const Route = createFileRoute("/Committee")({
   head: () => ({
     meta: [
       { title },

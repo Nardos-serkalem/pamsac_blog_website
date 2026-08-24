@@ -36,14 +36,14 @@ function Index() {
     <div>
       <section className="relative overflow-hidden">
         <img
-          src={heroImage}
-          alt="Solar flare erupting toward Earth's magnetosphere with aurora"
-          width={1920}
-          height={1088}
-          className="absolute inset-0 size-full object-cover opacity-45"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/80 to-background" />
-        <div className="relative mx-auto max-w-7xl px-5 py-24 md:py-32">
+  src={heroImage}
+  alt="Solar flare erupting toward Earth's magnetosphere with aurora"
+  width={1920}
+  height={1088}
+  className="absolute inset-0 size-full object-cover opacity-85"
+/>
+
+<div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/30 to-background/75" /> <div className="relative mx-auto max-w-7xl px-5 py-24 md:py-32">
           <Reveal>
             <span className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-3.5 py-1.5 text-xs font-medium uppercase tracking-[0.16em] text-primary">
               Space Science and Geospatial Institute · Ethiopia
@@ -121,7 +121,7 @@ function Index() {
           <Reveal>
             <div>
               <h2 className="text-3xl font-bold md:text-4xl">
-                Advancing geospace science from the equatorial region
+                Advancing Space Weather Research 
               </h2>
               <p className="mt-5 text-base leading-relaxed text-muted-foreground">
                 PAMSAC is the annual scientific conference of the Space and Planetary Science
@@ -130,14 +130,14 @@ function Index() {
                 geomagnetism and space weather.
               </p>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                The conference emphasises the equatorial and low-latitude African sector — a region
+                The conference emphasises the equatorial and low latitude African sector a region
                 critical to understanding ionospheric irregularities, the equatorial electrojet and
-                the technological impacts of space weather — and works to translate research into
+                the technological impacts of space weather and works to translate research into
                 actionable regional recommendations.
               </p>
               <Button asChild variant="outlineGlow" className="mt-7">
                 <Link to="/about">
-                  About PAMSAC & SSGI <ArrowRight className="size-4" />
+                  Committees <ArrowRight className="size-4" />
                 </Link>
               </Button>
             </div>
@@ -166,7 +166,7 @@ function Index() {
           <Reveal>
             <h2 className="text-3xl font-bold md:text-4xl">Thematic focus</h2>
             <p className="mt-3 max-w-2xl text-muted-foreground">
-              Seven scientific tracks spanning the Sun–Earth system and comparative planetary
+              Seven scientific tracks spanning the Sun Earth system and comparative planetary
               atmospheres.
             </p>
           </Reveal>

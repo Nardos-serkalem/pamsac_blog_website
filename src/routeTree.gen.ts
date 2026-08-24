@@ -10,7 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AboutRouteImport } from './routes/about'
+import { Route as CommitteeRouteImport } from './routes/Committee'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as PastConferencesRouteImport } from './routes/past-conferences'
 import { Route as SponsorsRouteImport } from './routes/sponsors'
@@ -21,9 +21,9 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AboutRoute = AboutRouteImport.update({
-  id: '/about',
-  path: '/about',
+const CommitteeRoute = CommitteeRouteImport.update({
+  id: '/Committee',
+  path: '/Committee',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -49,7 +49,7 @@ const ThematicAreasRoute = ThematicAreasRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
+  '/Committee': typeof CommitteeRoute
   '/contact': typeof ContactRoute
   '/past-conferences': typeof PastConferencesRoute
   '/sponsors': typeof SponsorsRoute
@@ -57,7 +57,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
+  '/Committee': typeof CommitteeRoute
   '/contact': typeof ContactRoute
   '/past-conferences': typeof PastConferencesRoute
   '/sponsors': typeof SponsorsRoute
@@ -66,7 +66,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/about': typeof AboutRoute
+  '/Committee': typeof CommitteeRoute
   '/contact': typeof ContactRoute
   '/past-conferences': typeof PastConferencesRoute
   '/sponsors': typeof SponsorsRoute
@@ -76,7 +76,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
-    | '/about'
+    | '/Committee'
     | '/contact'
     | '/past-conferences'
     | '/sponsors'
@@ -84,7 +84,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/about'
+    | '/Committee'
     | '/contact'
     | '/past-conferences'
     | '/sponsors'
@@ -92,7 +92,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
-    | '/about'
+    | '/Committee'
     | '/contact'
     | '/past-conferences'
     | '/sponsors'
@@ -101,7 +101,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AboutRoute: typeof AboutRoute
+  CommitteeRoute: typeof CommitteeRoute
   ContactRoute: typeof ContactRoute
   PastConferencesRoute: typeof PastConferencesRoute
   SponsorsRoute: typeof SponsorsRoute
@@ -117,11 +117,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/about': {
-      id: '/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof AboutRouteImport
+    '/Committee': {
+      id: '/Committee'
+      path: '/Committee'
+      fullPath: '/Committee'
+      preLoaderRoute: typeof CommitteeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -157,7 +157,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AboutRoute: AboutRoute,
+  CommitteeRoute: CommitteeRoute,
   ContactRoute: ContactRoute,
   PastConferencesRoute: PastConferencesRoute,
   SponsorsRoute: SponsorsRoute,
