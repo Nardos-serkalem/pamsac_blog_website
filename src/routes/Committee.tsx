@@ -9,31 +9,30 @@ const committeeMembers = [
   {
     name: "Nigussie Mezgebe Gidey (PhD)",
     position: "Space and Planetary Science LEO",
-    bio: "A short professional biography will be added here. This section can describe the member's academic background, research interests, professional experience, major contributions, and role in PAMSAC 2027.",
+    bio: "Dr. Nigussie Mezgebe Gidey is the Lead Executive Officer of the Space and Planetary Science Department at Ethiopia’s Space Science and Geospatial Institute (SSGI) and works with the Entoto Observatory and Research Center. His research centers on ionospheric physics, equatorial geomagnetic observations, and space weather over East Africa, including contributions to GPS TEC data assimilation and the early results from the Entoto equatorial geomagnetic station.",
     image: "/committee/committee1.jpg",
   },
   {
     name: "Daniel Atinafu Chekol",
     position: "Researcher",
-    bio: "A short professional biography will be added here. This section can describe the member's academic background, research interests, professional experience, major contributions, and role in PAMSAC 2027.",
+    bio: "Daniel Atinafu Chekol is a researcher in the Space Science Research Division at the Space Science and Geospatial Institute (SSGI). His research focuses on plasma physics, MHD waves, heliophysics, and ionospheric dynamics and GPS TEC assimilation over the East African equatorial region.",
     image: "/committee/committee2.jpg",
   },
   {
     name: "Chane Moges Seid (PhD)",
     position: "Researcher",
-    bio: "A short professional biography will be added here. This section can describe the member's academic background, research interests, professional experience, major contributions, and role in PAMSAC 2027.",
+    bio: "Dr. Chane Moges Seid is a researcher specializing in space sciences, radar and antenna systems, atmospheric coupling, and atmospheric dynamics. His  research includes interferometry observations of gravity wave effects on the sporadic E layer as well as studies on land use, land cover change, and surface temperature dynamics.",
     image: "/committee/committee3.jpg",
   },
   {
     name: "Lamessa Tamesgen Mogasa",
     position: "Researcher",
-    bio: "A short professional biography will be added here. This section can describe the member's academic background, research interests, professional experience, major contributions, and role in PAMSAC 2027.",
+    bio: "Lamessa Tamesgen Mogasa is a researcher at the Space Science and Geospatial Institute (SSGI) in Ethiopia. His work focuses on geomagnetic activity and space weather impacts on the African ionosphere, including studies on major geomagnetic storms and collaborative observations from the equatorial geomagnetic station at the Entoto Observatory and Research Center.",
     image: "/committee/committee4.jpg",
   },
   {
     name: "Nardos Serkalem Shiferaw",
-    position: "Machine Learning Engineer",
-    bio: "A short professional biography will be added here. This section can describe the member's academic background, research interests, professional experience, major contributions, and role in PAMSAC 2027.",
+    position: "Assistant Researcher at the space science and geospatial institute (SSGI)",
     image: "/committee/committee5.jpg",
   },
 ];

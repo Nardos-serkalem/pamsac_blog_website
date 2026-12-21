@@ -24,10 +24,10 @@ export const Route = createFileRoute("/contact")({
 });
 
 const contacts = [
-  { icon: Mail, label: "General enquiries", value: "pamsac@ssgi.gov.et" },
-  { icon: Mail, label: "Abstracts & programme", value: "abstracts@ssgi.gov.et" },
-  { icon: Mail, label: "Sponsorship", value: "partnerships@ssgi.gov.et" },
-  { icon: Phone, label: "Telephone", value: "+251 (0) 11 000 0000" },
+  { icon: Mail, label: "General enquiries", value: "nigussie.mezgebe@ssgi.gov.et, chane.moges@ssgi.gov.et" },
+  { icon: Mail, label: "Abstracts & programme", value: "pamsac@ssgi.gov.et" },
+  { icon: Mail, label: "Sponsorship", value: "pamsac@ssgi.gov.et" },
+  { icon: Phone, label: "Telephone", value: "+251 111 83 32 474, +251 111 896 10150" },
   { icon: MapPin, label: "Address", value: "SSGI Headquarters, Addis Ababa, Ethiopia" },
 ];
 
@@ -61,7 +61,7 @@ function ContactPage() {
                 </span>
                 <h2 className="text-xl font-semibold">Message sent</h2>
                 <p className="text-muted-foreground">
-                  Thank you — the organizing committee will respond to your message shortly.
+                  Thank you! the organizing committee will respond to your message shortly.
                 </p>
                 <Button variant="outlineGlow" onClick={() => setSent(false)}>
                   Send another message

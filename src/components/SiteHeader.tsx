@@ -9,7 +9,6 @@ const links = [
   { to: "/committee", label: "Committee" },
   { to: "/past-conferences", label: "Past Conferences" },
   { to: "/thematic-areas", label: "Thematic Areas" },
-  { to: "/sponsors", label: "Sponsors & Partners" },
   { to: "/contact", label: "Contact" },
 ] as const;
 

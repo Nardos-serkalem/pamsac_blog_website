@@ -19,7 +19,7 @@ export function SiteFooter() {
             </p>
             <p className="flex items-start gap-2">
               <Mail className="mt-0.5 size-4 text-primary" />
-              pamsac@ssgi.gov.et
+              info@ssgi.gov.et
             </p>
             <p className="flex items-start gap-2">
               <Globe className="mt-0.5 size-4 text-primary" />
@@ -58,7 +58,7 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
             <li>
               <Link to="/sponsors" className="hover:text-primary">
-                Sponsors & Partners
+              
               </Link>
             </li>
             <li>
@@ -68,16 +68,7 @@ export function SiteFooter() {
             </li>
           </ul>
           <div className="mt-5 flex gap-2">
-            {[Linkedin, Twitter, Youtube].map((Icon, i) => (
-              <a
-                key={i}
-                href="#"
-                aria-label="Social link placeholder"
-                className="flex size-9 items-center justify-center rounded-md border border-border text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary"
-              >
-                <Icon className="size-4" />
-              </a>
-            ))}
+
           </div>
         </div>
       </div>

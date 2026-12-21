@@ -30,9 +30,8 @@ function PastConferencesPage() {
             <p className="text-xs font-medium uppercase tracking-[0.2em] text-primary">Archive</p>
             <h1 className="mt-4 max-w-3xl text-4xl font-bold md:text-6xl">Past conferences</h1>
             <p className="mt-5 max-w-2xl text-lg text-muted-foreground">
-              Six editions of scientific exchange in Addis Ababa — from SPSC (2020–2023) to PAMSAC
-              today. Photographs and summaries below are placeholders ready to be replaced with
-              archival material.
+              Six editions of scientific exchange in Addis Ababa from SPSC (2020–2026) to PAMSAC
+              today.
             </p>
           </Reveal>
         </div>

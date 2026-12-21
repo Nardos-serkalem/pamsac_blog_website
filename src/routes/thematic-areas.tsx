@@ -104,7 +104,7 @@ function ThematicAreasPage() {
               href="mailto:abstracts@ssgi.gov.et"
               className="mt-6 inline-flex items-center gap-2 font-display text-lg font-semibold text-primary hover:underline"
             >
-              <Mail className="size-5" /> abstracts@ssgi.gov.et
+              <Mail className="size-5" /> pamsac@ssgi.gov.et
             </a>
             <div className="mt-8">
               <Button asChild variant="flare" size="lg">
